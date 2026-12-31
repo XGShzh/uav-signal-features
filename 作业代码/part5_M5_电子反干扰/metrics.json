@@ -1,0 +1,48 @@
+{
+  "module": "M5 特征支撑电子反干扰",
+  "processing_gain_fhss_db": 20.0,
+  "processing_gain_dsss_db": 43.10905629376141,
+  "avail_baseline": 0.6825699999999999,
+  "avail_rl_afh": 0.9978294999999999,
+  "avail_rl_seeds": {
+    "4": 0.999,
+    "14": 0.9984999999999998,
+    "24": 0.99776,
+    "34": 0.9964999999999997,
+    "44": 0.9973874999999999
+  },
+  "avail_rl_min": 0.9964999999999997,
+  "avail_rl_max": 0.999,
+  "avail_rl_eps_bound": 0.996875,
+  "spoof_detect": {
+    "power": {
+      "pd50_jsr_db": 5.93359375,
+      "auc": 0.587958685,
+      "threshold": 6.909093799363628
+    },
+    "correlation": {
+      "pd50_jsr_db": -1.5439560439560438,
+      "auc": 0.864094365,
+      "threshold": -1.3047914645387797
+    },
+    "ins": {
+      "pd50_jsr_db": -6.572243022464262,
+      "auc": 0.989285115,
+      "threshold": 2.5525345378128046
+    }
+  },
+  "spoof_detect_model": {
+    "sigma_power_db": 3.0,
+    "sidelobe_floor_db": -13.0,
+    "sigma_corr_db": 5.0,
+    "sigma_ins_m": 1.0,
+    "spoof_off_m": 30.0,
+    "spoof_margin_db": -3.0,
+    "spoof_slope_db": 1.5,
+    "pf": 0.01,
+    "auc_ref_jsr_db": -6.0
+  },
+  "spoof_detect_n_mc": 20000,
+  "ins_aided_max_error_m": 2.303584504802956,
+  "unprotected_max_error_m": 29.999999978768827
+}

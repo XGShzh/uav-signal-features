@@ -1,0 +1,26 @@
+# ============================================================
+# 跟踪代码与报告；忽略文献 PDF、临时产物与构建缓存
+# ============================================================
+/*
+!/作业代码/
+!/SYSU_Latex_Template-main/
+!/README.md
+!/.gitignore
+
+# Python / matplotlib 构建产物
+__pycache__/
+*.py[cod]
+.mplcache/
+*.log
+
+# LaTeX 构建产物
+*.aux
+*.bbl
+*.blg
+*.out
+*.toc
+*.xdv
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+main_revision*

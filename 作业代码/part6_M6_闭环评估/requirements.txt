@@ -1,0 +1,4 @@
+# M6 闭环评估：Python 3.10+（实测环境 Python 3.14 / numpy 2.x / matplotlib 3.11）
+# 本模块只读取 M2~M5 写出的 metrics.json，需先运行 M2~M5
+numpy>=1.24
+matplotlib>=3.7

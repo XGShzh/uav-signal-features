@@ -1,0 +1,8 @@
+# M3 电子侦察：Python 3.10+（实测环境 Python 3.14 / numpy 2.x / scipy 1.18 /
+# matplotlib 3.11 / scikit-learn 1.9）
+# 说明：识别分支的随机森林默认以单进程运行（n_jobs=1），以兼容容器 / CI /
+# 禁止多进程管道的受限环境；如本机资源充足可设环境变量 UAV_RF_NJOBS=-1 加速。
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+scikit-learn>=1.3

@@ -1,0 +1,41 @@
+{
+  "module": "M2 信号特征分析（选题主体）",
+  "n_features": 16,
+  "n_features_extracted": 10,
+  "n_features_protocol": 6,
+  "n_signal_types": 3,
+  "hop_extract_max_error_khz": 12.698412698413541,
+  "hop_channel_spacing_khz": 158.73015873015873,
+  "cyclic_strength_db": {
+    "遥控链路 FHSS": -0.039712011218631216,
+    "图传链路 OFDM": 12.69451353136052,
+    "导航信号 GPS C/A": 6.6594640528669125
+  },
+  "papr_db": {
+    "遥控链路 FHSS": 0.28214062120885725,
+    "图传链路 OFDM": 11.198749592557085,
+    "导航信号 GPS C/A": 0.0
+  },
+  "evm_clean_pct": 2.753421972605091e-14,
+  "evm_snr15_pct": 16.02520643104471,
+  "separability": {
+    "trace_ratio": 2574.4057928490324,
+    "min_fisher_ratio": 0.00015530361857431246,
+    "n_dims_fisher_gt1": 9,
+    "nearest_centroid_acc": 1.0,
+    "snr_db": 20.0,
+    "m_per_class": 40,
+    "fisher_ratio_per_dim": {
+      "平均功率_dB": 0.0,
+      "峰均比PAPR_dB": 2156.53,
+      "包络抖动": 2909463.56,
+      "峰值幅度": 1560.11,
+      "中心频率_MHz": 195321.0,
+      "占用带宽99_pct_MHz": 441321.12,
+      "带宽3dB_MHz": 1616896.55,
+      "谱平坦度": 1721579.1,
+      "循环特征强度_dB": 22590.02,
+      "循环谱高频保持度": 115550.22
+    }
+  }
+}

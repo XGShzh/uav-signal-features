@@ -1,0 +1,4 @@
+# M4 电子干扰：Python 3.10+（实测环境 Python 3.14 / numpy 2.x / matplotlib 3.11）
+# 复用 part1_M1_信号建模 的 GFSK 调制，故需要 numpy；绘图需要 matplotlib
+numpy>=1.24
+matplotlib>=3.7

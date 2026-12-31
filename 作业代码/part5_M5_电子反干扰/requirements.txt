@@ -1,0 +1,3 @@
+# M5 电子反干扰：Python 3.10+（实测环境 Python 3.14 / numpy 2.x / matplotlib 3.11）
+numpy>=1.24
+matplotlib>=3.7

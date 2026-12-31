@@ -1,0 +1,4 @@
+# M1 信号建模：Python 3.10+（实测环境 Python 3.14 / numpy 2.x / scipy 1.18 / matplotlib 3.11）
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
